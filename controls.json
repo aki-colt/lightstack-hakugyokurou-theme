@@ -1,0 +1,158 @@
+{
+  "button": {
+    "Face": "surface",
+    "Hover": "tint",
+    "Focus": "shade",
+    "Pressed": "shade",
+    "Disabled": "muted",
+    "Radius": 3,
+    "Border": 1,
+    "PaddingX": 12,
+    "PaddingY": 8,
+    "Size": 14
+  },
+  "primary": {
+    "Radius": 3,
+    "Weight": 600,
+    "PaddingY": 9
+  },
+  "tool": {
+    "Hover": "tint",
+    "Pressed": "shade",
+    "Focus": "tint",
+    "Radius": 2
+  },
+  "toolbar": {
+    "Gap": 6
+  },
+  "upload": {
+    "Face": "accent",
+    "Hover": "shade",
+    "Pressed": "tint",
+    "Focus": "accent",
+    "Disabled": "muted",
+    "PaddingX": 14,
+    "PaddingY": 8,
+    "Radius": 3,
+    "IconSize": 19,
+    "Gap": 7,
+    "Weight": 600
+  },
+  "filter": {
+    "Face": "surface",
+    "Hover": "tint",
+    "Focus": "shade",
+    "Pressed": "shade",
+    "Disabled": "muted",
+    "Radius": 3,
+    "Border": 1,
+    "PaddingX": 12,
+    "PaddingY": 8,
+    "Size": 14,
+    "IconSize": 17,
+    "Gap": 7
+  },
+  "search": {
+    "Face": "paper",
+    "Hover": "tint",
+    "Focus": "surface",
+    "IconSize": 22,
+    "PaddingX": 13,
+    "MinHeight": 38
+  },
+  "input": {
+    "Face": "surface",
+    "Hover": "tint",
+    "Focus": "surface",
+    "Disabled": "muted",
+    "Border": 1,
+    "Radius": 3,
+    "Size": 15,
+    "PaddingX": 10,
+    "PaddingY": 8
+  },
+  "select": {
+    "Face": "surface",
+    "Hover": "tint",
+    "Focus": "shade",
+    "Pressed": "shade",
+    "Disabled": "muted",
+    "Radius": 3,
+    "Border": 1,
+    "PaddingX": 9,
+    "PaddingY": 8,
+    "Size": 14
+  },
+  "check": {
+    "Gap": 7,
+    "Size": 14
+  },
+  "form": {
+    "Face": "surface",
+    "Border": 1,
+    "Radius": 3,
+    "Gap": 11
+  },
+  "path": {
+    "Face": "tint",
+    "Gap": 4,
+    "PaddingX": 9,
+    "PaddingY": 5,
+    "Border": 1,
+    "Radius": 2
+  },
+  "crumb": {
+    "Hover": "surface",
+    "Pressed": "shade",
+    "Focus": "surface",
+    "PaddingX": 7,
+    "PaddingY": 6,
+    "Weight": 500,
+    "IconSize": 17
+  },
+  "current": {
+    "Face": "surface",
+    "Weight": 600,
+    "PaddingX": 9,
+    "PaddingY": 6,
+    "Radius": 2,
+    "Size": 15
+  },
+  "separator": {
+    "IconSize": 14
+  },
+  "row": {
+    "IconSize": 21,
+    "Hover": "tint",
+    "Pressed": "shade"
+  },
+  "menu": {
+    "Hover": "tint",
+    "Pressed": "shade",
+    "Focus": "shade",
+    "Radius": 3,
+    "IconSize": 18
+  },
+  "dialog": {
+    "Face": "paper",
+    "Radius": 4,
+    "Border": 1,
+    "Gap": 12
+  },
+  "player": {
+    "Face": "cinema",
+    "Gap": 6,
+    "PaddingX": 14
+  },
+  "transport": {
+    "IconSize": 21,
+    "Radius": 3,
+    "PaddingX": 8,
+    "PaddingY": 8,
+    "Hover": "accent",
+    "Pressed": "shade"
+  },
+  "slider": {
+    "Radius": 2
+  }
+}

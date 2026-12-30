@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "Colors": {
+    "ink": {
+      "Light": "#6E344F",
+      "Dark": "#FFE2EA"
+    },
+    "paper": {
+      "Light": "#FFF8FA",
+      "Dark": "#34304B"
+    },
+    "plum": {
+      "Light": "#793C59",
+      "Dark": "#FAC3DB"
+    },
+    "line": {
+      "Light": "#CC94AA",
+      "Dark": "#A46C8A"
+    },
+    "wash": {
+      "Light": "#F9DFE9",
+      "Dark": "#513650"
+    }
+  },
+  "Styles": {
+    "porcelain": {
+      "Foreground": "@ink",
+      "Background": "@paper",
+      "BorderColor": "@line",
+      "Metrics": {
+        "Radius": 3,
+        "Border": 1
+      },
+      "States": {
+        "hover": {
+          "Background": "@wash",
+          "Foreground": "@ink"
+        },
+        "pressed": {
+          "Background": "@plum",
+          "Foreground": "@paper"
+        }
+      }
+    },
+    "petal": {
+      "BasedOn": "porcelain",
+      "Icon": "nav.collections",
+      "Template": "icon-label",
+      "Metrics": {
+        "PaddingX": 10,
+        "Weight": 600,
+        "IconSize": 20
+      }
+    },
+    "seal": {
+      "Background": "@plum",
+      "Foreground": "@paper",
+      "BorderColor": "@plum",
+      "Metrics": {
+        "Border": 1,
+        "Weight": 600,
+        "PaddingX": 14,
+        "Gap": 8
+      },
+      "Art": {
+        "Image": "brand",
+        "Fit": "contain",
+        "Align": "left",
+        "Opacity": 29
+      },
+      "Template": "label-icon",
+      "States": {
+        "hover": {
+          "Background": "@wash",
+          "Foreground": "@ink"
+        },
+        "pressed": {
+          "Background": "@ink",
+          "Foreground": "@paper"
+        }
+      }
+    }
+  },
+  "Types": {
+    "editor": {
+      "BorderColor": "@line"
+    }
+  },
+  "Roles": {
+    "path": {
+      "BasedOn": "porcelain"
+    },
+    "upload": {
+      "BasedOn": "seal"
+    }
+  },
+  "Pages": {
+    "library": {
+      "search": {
+        "BasedOn": "porcelain",
+        "Metrics": {
+          "MinHeight": 42
+        }
+      }
+    },
+    "collections": {
+      "search": {
+        "Background": "@wash",
+        "Foreground": "@ink"
+      }
+    },
+    "upload": {
+      "form": {
+        "BorderColor": "@line",
+        "Background": "@paper",
+        "Metrics": {
+          "Radius": 5
+        }
+      }
+    }
+  },
+  "IDs": {
+    "nav.settings": {
+      "BasedOn": "petal"
+    },
+    "nav.upload": {
+      "BasedOn": "seal",
+      "Art": {
+        "Image": "brand",
+        "Fit": "cover",
+        "Align": "left",
+        "Opacity": 22
+      }
+    },
+    "library.search": {
+      "Art": {
+        "Image": "twig",
+        "Fit": "contain",
+        "Align": "right",
+        "Opacity": 30,
+        "MinWidth": 360
+      },
+      "Template": "editor-icon",
+      "States": {
+        "focus": {
+          "BorderColor": "@plum"
+        }
+      }
+    },
+    "collections.search": {
+      "Template": "icon-editor"
+    },
+    "upload.choose": {
+      "Template": "icon-above",
+      "Metrics": {
+        "Gap": 4,
+        "IconSize": 22
+      }
+    },
+    "upload.submit": {
+      "Template": "label-icon"
+    },
+    "themes.dialog": {
+      "BorderColor": "@line"
+    },
+    "disk.path": {
+      "Art": {
+        "Image": "twig",
+        "Align": "right",
+        "Opacity": 20,
+        "MinWidth": 460
+      }
+    }
+  }
+}
